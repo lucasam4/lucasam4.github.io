@@ -7,13 +7,13 @@ permalink: /cv/
 <style>
   .post-content h2 { color: #1D4ED8; border-top: 1px solid #d9d9d9; padding-top: 20px; margin-top: 30px; }
   .post-content h2:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
-  .post-content .meta { color: #6b6b6bb6; font-size: 0.9em; }
+  .post-content .meta { color: #6b6b6bfb; font-size: 0.9em; }
 </style>
 
 ## Education
 
 **PhD in Solar Physics & Space Weather**<br>
-<span class="meta">Dublin Institute for Advanced Studies (DIAS) & Trinity College Dublin | 2026 – present<br>
+<span class="meta">Dublin Institute for Advanced Studies (DIAS) & Trinity College Dublin | Sept 2026 – present<br>
 Supervisor: Prof. Peter Gallagher</span>
 
 - Researching the effects of solar flares on the geomagnetic field.
@@ -22,19 +22,36 @@ Supervisor: Prof. Peter Gallagher</span>
 **Honours Bachelor Degree in Physics & Astrophysics**<br>
 <span class="meta">Trinity College Dublin | 2021 – 2025</span>
 
+- Modules covering various topics in physics and astrophysics including: Cosmology, Stellar and Galactic Astrophysics, Classical and Quantum Mechanics, Electromagnetism, and Computational and experimental laboratories.
 - Final year project: *The Solar Origins and Geomagnetic Impacts of the May and October 2024 Storms*
 
-## Research experience
+## Experience
 
-**Final Year Undergraduate Research Project** (2024)
+**Private Tutor** (2024)
+<span class="meta"> Nov 2023 – June 2026<br>
 
-- Investigated the impact of solar flares and CMEs on the ionosphere and geomagnetic field.
-- Analysed CME velocities and arrival times using LASCO imagery.
-- Installed and operated Raspberry Pi and EZIE-Mag magnetometers.
+- Provided one-to-one tuition to post-primary students in Mathematics
+- Supported students in developing understanding and confidence in mathematical concepts.
+- Customised lessons for specific interests and challenges of students.
 
-**Summer Undergraduate Research Experience** (2024)
+**Final Year Undergraduate Research Project** 
+<span class="meta">Dublin Institute for Advanced Studies (DIAS) & Trinity College Dublin | Sept 2024 – Nov 2024<br>
+Supervisor: Prof. Peter Gallagher & Dr. Sophie Murray </span>
 
-- Processed spectroscopic and photometric data to study Type Ia supernovae.
+- Investigated the impact of solar flares and Coronal Mass Ejections (CMEs) on the Earth’s ionosphere and geomagnetic field using ground and space-based data.
+- Analysed CME velocities and their arrival times using LASCO imagery, comparing determined velocities
+with those from other CME velocity datasets and models.
+- Installed and operated Raspberry Pi magnetometers and EZIE-Mag systems to enhance geomagnetic
+observations.
+
+
+**Summer Undergraduate Research Experience** 
+<span class="meta"> Trinity College Dublin | May 2024 – Aug 2024<br>
+Supervisor: Prof. Kate Maguire
+
+- Analysed Type Ia supernovae data to investigate their explosion mechanisms.
+- Processed and calibrated spectroscopic and photometric data to create and study light curves.
+- Developed computational skills, including data analysis, Gaussian Processes, and spectral fitting.
 
 ## Honours and awards
 
