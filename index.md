@@ -15,7 +15,7 @@ My PhD is funded by Research Ireland through the Met Éireann Government of Irel
 
 ## Contact
 
-Email: alucas@cp.dias.ie
+Email: [alucas@cp.dias.ie](mailto:alucas@cp.dias.ie)
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 

@@ -27,14 +27,14 @@ Supervisor: Prof. Peter Gallagher</span>
 
 ## Experience
 
-**Private Tutor** (2024)
+**Private Tutor**<br>
 <span class="meta"> Nov 2023 – June 2026<br>
 
-- Provided one-to-one tuition to post-primary students in Mathematics
+- Provided one-to-one tuition to post-primary students in Mathematics.
 - Supported students in developing understanding and confidence in mathematical concepts.
 - Customised lessons for specific interests and challenges of students.
 
-**Final Year Undergraduate Research Project** 
+**Final Year Undergraduate Research Project**<br>
 <span class="meta">Dublin Institute for Advanced Studies (DIAS) & Trinity College Dublin | Sept 2024 – Nov 2024<br>
 Supervisor: Prof. Peter Gallagher & Dr. Sophie Murray </span>
 
@@ -45,7 +45,7 @@ with those from other CME velocity datasets and models.
 observations.
 
 
-**Summer Undergraduate Research Experience** 
+**Summer Undergraduate Research Experience**<br> 
 <span class="meta"> Trinity College Dublin | May 2024 – Aug 2024<br>
 Supervisor: Prof. Kate Maguire
 
@@ -75,5 +75,13 @@ Supervisor: Prof. Kate Maguire
 
 ## Outreach and volunteering
 
-- Dunsink Observatory Public Visitor Nights (2026 – present)
-- Student2Student Mentor, Trinity College Dublin (2022 – 2023)
+**Dunsink Observatory Public Visitor Nights**<br>
+<span class="meta"> Oct 2026 – present<br>
+
+- Welcoming visitors and sharing the observatory's history.
+- Communicating my research and astronomical topics in a clear and accessible way to a wide public audience.
+
+**Student2Student Mentor**<br>
+<span class="meta"> Trinity College Dublin | Sept 2022 – May 2023<br>
+
+- Mentored incoming first year students to help them transition into college.
