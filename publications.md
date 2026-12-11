@@ -11,4 +11,4 @@ permalink: /publications/
   Alexandra Ruth Fogg, Amy R. Lucas, Laura A. Hayes, Serhii M. Ivanov, Simon J. Walker, John Malone-Leigh, Sophie A. Murray, Sadhbh R. Leahy, Caitríona M. Jackman, and Peter T. Gallagher.
   *Journal of Space Weather and Space Climate*, **16**, Article 2 (2026).
   <br>
-  DOI - <u>(https://doi.org/10.1051/swsc/2025044)
+  <a class="doi" href="https://doi.org/10.1051/swsc/2025044">DOI</a>
