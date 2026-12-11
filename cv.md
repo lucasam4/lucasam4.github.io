@@ -6,12 +6,15 @@ permalink: /cv/
 
 ## Education
 
-**PhD in Solar Physics & Space Weather**, Dublin Institute for Advance Studies (DIAS) & Trinity College Dublin (2026 – present), Superviser
+**PhD in Solar Physics & Space Weather**
+<small> Dublin Institute for Advance Studies (DIAS) & Trinity College Dublin | 2026 – present
+<small> Supervisor: Prof. Peter Gallagher
 
 - Researching the effects of solar flares on the geomagnetic field.
 - Develop an automatic detection tool for solar flare effects using machine learning.
 
-**Honours Bachelor Degree in Physics & Astrophysics**, Trinity College Dublin (2021 – 2025)
+**Honours Bachelor Degree in Physics & Astrophysics**
+<small> Trinity College Dublin | 2021 – 2025
 
 - Final year project: *The Solar Origins and Geomagnetic Impacts of the May and October 2024 Storms*
 

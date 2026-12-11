@@ -1,6 +1,7 @@
 title: ""
-theme: minima
+theme: jekyll-theme-cayman
 
+# Pages shown in the top menu, in this order
 header_pages:
   - index.md
   - cv.md

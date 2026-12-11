@@ -17,4 +17,13 @@ My PhD is funded by a Research Ireland through the Met Éireann Government of Ir
 
 Email: alucas@cp.dias.ie
 
-[ORCID](https://orcid.org/0009-0008-3084-2782) | [LinkedIn](https://www.linkedin.com/in/amy-lucas-4658093a5) | [GitHub](https://github.com/lucasam4)
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<p style="font-size: 2rem;">
+  <a href="https://orcid.org/0009-0008-3084-2782" aria-label="ORCID" title="ORCID"><i class="fa-brands fa-orcid" style="color:#A6CE39;"></i></a>
+  &nbsp;
+  <a href="https://github.com/lucasam4" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" style="color:#181717;"></i></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/amy-lucas-4658093a5" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" style="color:#0A66C2;"></i></a>
+</p>
+
