@@ -5,6 +5,20 @@
 
 .post-content h2 {
   color: #1D4ED8;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+.post-content h2:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.post-content .meta {
+  color: #6b6b6b;
+  font-size: 0.9em;
 }
 
 .post-content a.doi,
