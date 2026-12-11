@@ -4,6 +4,12 @@ title: CV
 permalink: /cv/
 ---
 
+<style>
+  .post-content h2 { color: #1D4ED8; border-top: 1px solid #d9d9d9; padding-top: 20px; margin-top: 30px; }
+  .post-content h2:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+  .post-content .meta { color: #6b6b6bb6; font-size: 0.9em; }
+</style>
+
 ## Education
 
 **PhD in Solar Physics & Space Weather**<br>
@@ -11,10 +17,10 @@ permalink: /cv/
 Supervisor: Prof. Peter Gallagher</span>
 
 - Researching the effects of solar flares on the geomagnetic field.
-- Develop an automatic detection tool for solar flare effects using machine learning.
+- Developing an automatic detection tool for solar flare effects using machine learning.
 
-**Honours Bachelor Degree in Physics & Astrophysics**
-<small> Trinity College Dublin | 2021 – 2025 <small>
+**Honours Bachelor Degree in Physics & Astrophysics**<br>
+<span class="meta">Trinity College Dublin | 2021 – 2025</span>
 
 - Final year project: *The Solar Origins and Geomagnetic Impacts of the May and October 2024 Storms*
 
@@ -31,11 +37,24 @@ Supervisor: Prof. Peter Gallagher</span>
 - Processed spectroscopic and photometric data to study Type Ia supernovae.
 
 ## Honours and awards
-| Award | Date | Details |
-|---|---|---|
-| Met Éireann Government of Ireland Postgraduate Scholarship | Sept 2026 | Highly competitive scholarship from Research Ireland that fully funds my PhD stipend, fees and research expenses. |
-| McGilp Project Prize in Physics | Oct 2025 | Awarded for achiveing the highest mark for my undergraduate final year project. |
 
+<table>
+  <thead>
+    <tr><th>Award</th><th>Date</th><th>Details</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Met Éireann Government of Ireland Postgraduate Scholarship</td>
+      <td style="white-space: nowrap;">Sept 2026</td>
+      <td>Highly competitive scholarship from Research Ireland that fully funds my PhD stipend, fees and research expenses.</td>
+    </tr>
+    <tr>
+      <td>McGilp Project Prize in Physics</td>
+      <td style="white-space: nowrap;">Oct 2025</td>
+      <td>Awarded for achieving the highest mark for my undergraduate final year project.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Outreach and volunteering
 

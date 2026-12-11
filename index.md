@@ -10,7 +10,7 @@ Hi, I'm Amy Lucas, a PhD researcher at Dunsink Observatory, Dublin Institute for
 
 I study the effects of solar flares on the geomagnetic field, linking what occurs on the Sun to how it affects the Earth. I analyse solar flare effects (sfes) in magnetometer data and plan to develop an automatic detection tool using machine learning.
 
-My PhD is funded by a Research Ireland through the Met Éireann Government of Ireland Postgraduate Scholarship.
+My PhD is funded by Research Ireland through the Met Éireann Government of Ireland Postgraduate Scholarship.
 
 
 ## Contact
