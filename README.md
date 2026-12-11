@@ -1,2 +1,2 @@
 # Personal Website
-https://amylucas.github.io/
+https://lucasam4.github.io/
