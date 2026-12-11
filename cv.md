@@ -7,8 +7,8 @@ permalink: /cv/
 ## Education
 
 **PhD in Solar Physics & Space Weather**<br>
-<small>Dublin Institute for Advance Studies (DIAS) & Trinity College Dublin | 2026 – present<small><br>
-<small>Supervisor: Prof. Peter Gallagher<small>
+<span class="meta">Dublin Institute for Advanced Studies (DIAS) & Trinity College Dublin | 2026 – present<br>
+Supervisor: Prof. Peter Gallagher</span>
 
 - Researching the effects of solar flares on the geomagnetic field.
 - Develop an automatic detection tool for solar flare effects using machine learning.
@@ -31,9 +31,11 @@ permalink: /cv/
 - Processed spectroscopic and photometric data to study Type Ia supernovae.
 
 ## Honours and awards
+| Award | Date | Details |
+|---|---|---|
+| Met Éireann Government of Ireland Postgraduate Scholarship | Sept 2026 | Highly competitive scholarship from Research Ireland that fully funds my PhD stipend, fees and research expenses. |
+| McGilp Project Prize in Physics | Oct 2025 | Awarded for achiveing the highest mark for my undergraduate final year project. |
 
-- Government of Ireland Postgraduate Scholarship, Research Ireland with Met Éireann (2026)
-- Project Prize in Physics, highest mark for undergraduate final year project (2025)
 
 ## Outreach and volunteering
 

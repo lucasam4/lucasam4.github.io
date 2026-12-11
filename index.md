@@ -4,9 +4,9 @@ title: Home
 permalink: /
 ---
 
-Hi, I'm Amy Lucas, a PhD researcher at Dunsink Observatory, Dublin Institute for Advance Studies (DIAS) and Trinity College Dublin. I'm working in the Solar Physics and Space Weather group.
+## About me
 
-## My research
+Hi, I'm Amy Lucas, a PhD researcher at Dunsink Observatory, Dublin Institute for Advanced Studies (DIAS) and Trinity College Dublin. I'm working in the Solar Physics and Space Weather group.
 
 I study the effects of solar flares on the geomagnetic field, linking what occurs on the Sun to how it affects the Earth. I analyse solar flare effects (sfes) in magnetometer data and plan to develop an automatic detection tool using machine learning.
 
